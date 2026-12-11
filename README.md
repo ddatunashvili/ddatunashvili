@@ -25,6 +25,9 @@ running in production. Through my studio **404friends** that came to 15 projects
 mobile, native desktop, streaming, and AI. Before founding it I spent five years at **RE:NODE**,
 building the hosting platform behind 1200+ servers.
 
+> **Open to remote roles** — full-time or contract (full-stack, backend, React Native), EU/EMEA hours from Tbilisi (GMT+4).
+> Reach me at [davitidatunashvili98@gmail.com](mailto:davitidatunashvili98@gmail.com) or on [LinkedIn](https://linkedin.com/in/ddatunashvili).
+
 <br>
 
 <table>
