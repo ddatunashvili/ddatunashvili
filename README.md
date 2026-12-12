@@ -22,7 +22,7 @@
 
 I build software end to end — from the API and the database through to the pipeline that keeps it
 running in production. Through my studio **404friends** that came to 15 projects in 2026, across web,
-mobile, native desktop, streaming, and AI. Before founding it I spent five years at **RE:NODE**,
+mobile, native desktop, streaming, and AI. Since 2021 I have also worked at **RE:NODE**,
 building the hosting platform behind 1200+ servers.
 
 > **Open to remote roles** — full-time or contract (full-stack, backend, React Native), EU/EMEA hours from Tbilisi (GMT+4).
@@ -35,7 +35,7 @@ building the hosting platform behind 1200+ servers.
 <td width="50%" valign="top">
 
 #### [Chiti](https://chiti.com.ge/)
-Delivery, taxi and classifieds super-app — six roles, 82 routes, 1,775 tests.
+Delivery, taxi and classifieds super-app — six roles, 82 routes.
 
 `React Native` `TypeScript` `Socket.IO`
 
@@ -116,7 +116,7 @@ Software studio delivering web, mobile, native desktop, streaming and AI product
 contracts. Leads four developers plus QA, owns architecture and delivery, and runs infrastructure
 end to end — provisioning, Docker, Nginx, CI/CD, monitoring and backups.
 
-**Full Stack Developer — [RE:NODE](https://renode.space)** · *Oct 2021 – Jan 2026*
+**Full Stack Developer — [RE:NODE](https://renode.space)** · *Oct 2021 – Present*
 Multi-tenant hosting platform serving 500+ clients across 1200+ servers. Built the orchestration
 system for automated provisioning, scaling and recovery (deploys under 5 minutes), the infrastructure
 APIs behind VDS, web, game, database and storage hosting, and the Stripe/PayPal billing layer.
